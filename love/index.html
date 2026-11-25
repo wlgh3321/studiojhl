@@ -1012,7 +1012,7 @@ async function saveCard(){
 async function shareTest(){
   const S=SUB[last.sub];
   const url=LANG==="en"?"https://studiojhl.com/love/en.html":"https://studiojhl.com/love/";
-  const text=tr(`나는 ‘${S.n}’ 나왔어 ㅋㅋ 너는 무슨 유형이야?`,`I got “${S.n}” lol. What’s your attachment style?`);
+  const text=tr(`나의 연애 애착유형은 ‘${S.n}’`,`My attachment style: ${S.n}`);
   if(navigator.share){try{await navigator.share({title:tr("연애 애착유형 테스트","Attachment Style Test"),text,url})}catch(e){}return}
   try{await navigator.clipboard.writeText(`${text} ${url}`);toast(tr("링크를 복사했어요. 원하는 곳에 붙여넣기 하세요.","Link copied! Paste it anywhere."))}
   catch(e){toast(url)}
