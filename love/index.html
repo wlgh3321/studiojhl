@@ -7,7 +7,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="연애 애착유형 테스트 | 나는 불안형? 회피형? 안정형?">
 <meta property="og:description" content="연애 속 24가지 장면에 몰입해서 고르면, 12가지 세부 유형 중 나의 연애 유형을 알려드려요. 나와 연인의 MBTI 맞춤 장면.">
-<meta property="og:image" content="https://studiojhl.com/love/og-ko.png">
+<meta property="og:image" content="https://studiojhl.com/love/og-ko.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://studiojhl.com/love/">
@@ -116,7 +116,9 @@ section.blk:first-child{margin-top:0}
 .all div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.35}
 .all small{display:block;font-size:13px;color:var(--muted);margin-bottom:2px}
 .all .me{border:2px solid var(--rose);background:var(--soft);font-weight:600}
-.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:40px}
+.acts{display:grid;gap:12px;margin-top:40px}
+.acts2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.linkbtn{display:block;margin:4px auto 0;min-height:44px;padding:0 12px;background:none;border:0;color:var(--muted);font-size:14px;text-decoration:underline;text-underline-offset:3px}
 .toast{text-align:center;font-size:14px;color:var(--rose);min-height:20px;margin-top:10px}
 .disc{margin-top:24px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
 .mstep{font-size:14px;font-weight:600;color:var(--rose);margin-bottom:8px}
@@ -142,11 +144,11 @@ section.blk:first-child{margin-top:0}
 .mbox .hint{font-size:13px;color:var(--muted);text-align:center;margin:12px 0}
 .mbox .mact{margin-top:0}
 .loading{text-align:center;color:var(--muted);padding:60px 0;font-size:15px}
-.lang{position:fixed;top:12px;right:12px;z-index:15;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--rose);font-size:14px;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.lang{position:absolute;top:12px;right:12px;z-index:15;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--rose);font-size:14px;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.12)}
 .band{padding-top:64px}
 [hidden]{display:none!important}
 @media(max-width:400px){.mb{padding:10px}.mb span{font-size:13px}}
-@media(max-width:520px){.cards{grid-template-columns:minmax(0,1fr)}.cd.full{grid-column:auto}.acts{grid-template-columns:minmax(0,1fr)}.all{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cards{grid-template-columns:minmax(0,1fr)}.cd.full{grid-column:auto}.all{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.bar i,.opt{transition:none}}
 </style>
 </head>
@@ -159,13 +161,12 @@ section.blk:first-child{margin-top:0}
       <h1 data-i="t0">나의 연애 애착유형 테스트</h1>
       <p class="sub" data-i="t1">연애 속 24가지 장면에 직접 들어가 보세요. 그 순간 내 마음이 어떻게 움직이는지로 ‘불안’과 ‘회피’를 측정해, 12가지 세부 유형 중 나의 자리를 찾아드려요.</p>
       <div class="mapcard"><svg id="mapIntro" viewBox="0 0 320 330" role="img" aria-label="불안과 회피 두 축으로 나뉜 네 가지 애착유형 지도"></svg></div>
-      <div class="meta"><span class="pill" data-i="t2">24가지 상황</span><span class="pill" data-i="t3">약 5분</span><span class="pill" data-i="t4">나 × 연인 MBTI 맞춤</span><span class="pill" data-i="t5">12가지 세부 유형</span></div>
     </div>
   </header>
   <main class="wrap main">
     <div class="howto">
-      <div data-i="t6"><b>장면 속으로 들어가 주세요.</b> 시작 전에 나와 연인의 MBTI를 고르면, 장면은 연인이 실제로 할 법한 말과 행동으로, 선택지는 내가 실제로 할 법한 반응으로 바뀌어요.</div>
-      <div data-i="t7"><b>머리 말고 마음으로 골라요.</b> 상황마다 5가지 반응이 있어요. ‘이래야 성숙하지’가 아니라, 그 순간 실제로 내가 할 것 같은 반응에 가장 가까운 걸 골라 주세요.</div>
+      <div data-i="t6"><b>내 이야기라고 상상하면서 읽어 보세요.</b> 시작할 때 나와 연인의 MBTI를 고르면, 장면은 연인이 할 법한 말과 행동으로, 선택지는 내가 할 법한 반응으로 바뀌어요.</div>
+      <div data-i="t7"><b>정답은 없어요.</b> 상황마다 5가지 반응이 있는데, 그중 ‘어, 이거 완전 나다’ 싶은 걸 고르면 돼요. 솔직하게 고를수록 결과가 더 잘 맞아요.</div>
     </div>
     <button class="btn" id="startBtn" data-i="t8">시작하기</button>
   </main>
@@ -246,18 +247,20 @@ section.blk:first-child{margin-top:0}
       <div class="all" id="all"></div>
     </section>
     <div class="acts">
-      <button class="btn ghost" id="copyBtn" data-i="t22">결과 이미지로 저장</button>
-      <button class="btn" id="againBtn" data-i="t23">다시 하기</button>
+      <button class="btn" id="shareBtn" data-i="share">테스트 공유하기</button>
+      <div class="acts2">
+        <button class="btn ghost" id="copyBtn" data-i="save">결과 이미지 저장</button>
+        <button class="btn ghost" id="againBtn" data-i="t23">다시 하기</button>
+      </div>
     </div>
     <p class="toast" id="toast" aria-live="polite"></p>
+    <button class="linkbtn" id="openImg" data-i="openimg">저장이 안 되나요? 이미지 열어서 저장하기</button>
     <div class="modal" id="modal" hidden>
       <div class="mbox">
         <div class="loading" id="mLoad" data-i="t24">결과 카드를 만드는 중이에요…</div>
         <img id="mImg" alt="나의 연애 애착유형 결과 카드" hidden>
         <p class="hint" id="mHint"></p>
         <div class="mact">
-          <button class="btn" id="mSave" data-i="t25">이미지 저장하기</button>
-          <button class="btn ghost" id="mCopy" data-i="t26">이미지 복사하기</button>
           <button class="btn ghost" id="mClose" data-i="t27">닫기</button>
         </div>
       </div>
@@ -906,6 +909,7 @@ function renderResult(){
 <div class="cd"><h3>${tr("마음이 흔들리는 순간","What shakes you")}</h3><ul>${li(T.trig)}</ul></div>
 <div class="cd full"><h3>${tr("연인에게 바라는 것","What you need from a partner")}</h3><ul>${li(T.want)}</ul></div>
 <div class="cd full"><h3>${tr("잘 맞는 상대","Who you match with")}</h3><p>${T.mate}</p></div>`;
+  toast("");setTimeout(prepareCard,0);
   $("all").innerHTML=SUB.map((s,k)=>`<div class="${k===r.sub?"me":""}"><small style="color:${TYPES[s.t].c}">${TYPES[s.t].k}</small>${s.n}</div>`).join("");
 }
 
@@ -965,17 +969,53 @@ async function makeCard(){
 }
 let cardBlob=null,cardUrl="",cardData="";
 const cardName=()=>tr(`연애애착유형_${SUB[last.sub].n}.png`,`attachment-style-${SUB[last.sub].n.replace(/\s+/g,"-").toLowerCase()}.png`);
-async function openCard(){
-  $("modal").hidden=false;$("mLoad").hidden=false;$("mImg").hidden=true;$("mSave").disabled=true;$("mCopy").disabled=true;cardBlob=null;
-  $("mHint").textContent=tr("‘이미지 저장하기’를 누르거나, 이미지를 길게 눌러 저장할 수 있어요.","Tap “Save image”, or press and hold the image to save it.");
-  try{
+let cardBusy=null;
+function prepareCard(){
+  cardBlob=null;
+  const job=(async()=>{
     const cv=await makeCard();
-    cardBlob=await new Promise(z=>cv.toBlob(z,"image/png"));
+    const blob=await new Promise(z=>cv.toBlob(z,"image/png"));
+    if(job!==cardBusy)return;
     if(cardUrl)URL.revokeObjectURL(cardUrl);
-    cardUrl=URL.createObjectURL(cardBlob);cardData=cv.toDataURL("image/png");
-    $("mImg").src=cardData;$("mImg").hidden=false;$("mLoad").hidden=true;
-    $("mSave").disabled=false;$("mCopy").disabled=false;
-  }catch(e){$("mLoad").textContent=tr("이미지를 만들지 못했어요. 화면을 캡처해 주세요.","Couldn’t make the image. Please take a screenshot instead.")}
+    cardBlob=blob;cardUrl=URL.createObjectURL(blob);cardData=cv.toDataURL("image/png");
+  })().catch(()=>{});
+  cardBusy=job;return job;
+}
+function toast(m){$("toast").textContent=m}
+function openCard(){
+  $("modal").hidden=false;
+  $("mHint").textContent=tr("이미지를 꾹 눌러서 ‘사진 앱에 저장’ 또는 ‘이미지 저장’을 눌러 주세요. (PC는 우클릭 → 이미지 저장)","Press and hold the image, then tap “Save to Photos” or “Save image.” (On a computer: right-click → Save image.)");
+  if(cardData){$("mImg").src=cardData;$("mImg").hidden=false;$("mLoad").hidden=true}
+  else{$("mImg").hidden=true;$("mLoad").hidden=false;cardBusy&&cardBusy.then(()=>{if(cardData){$("mImg").src=cardData;$("mImg").hidden=false;$("mLoad").hidden=true}})}
+}
+async function saveCard(){
+  if(!cardBlob){toast(tr("결과 이미지를 만드는 중이에요. 잠시 후 다시 눌러 주세요.","Your result image is almost ready. Try again in a second."));return}
+  const name=cardName();
+  const ios=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  if(ios){
+    try{
+      const file=new File([cardBlob],name,{type:"image/png"});
+      if(navigator.canShare&&navigator.canShare({files:[file]})){
+        toast(tr("아래에 뜨는 창에서 ‘이미지 저장’을 누르면 사진첩에 들어가요.","Tap “Save Image” in the menu to add it to your Photos."));
+        await navigator.share({files:[file]});
+        toast(tr("사진첩을 확인해 주세요!","Check your Photos!"));
+        return;
+      }
+    }catch(e){if(e&&e.name==="AbortError"){toast("");return}}
+    openCard();return;
+  }
+  try{
+    const a=document.createElement("a");a.href=cardUrl;a.download=name;document.body.appendChild(a);a.click();a.remove();
+    toast(tr("저장했어요! 갤러리나 다운로드 폴더에서 확인해 주세요.","Saved! Check your gallery or downloads folder."));
+  }catch(e){openCard()}
+}
+async function shareTest(){
+  const S=SUB[last.sub];
+  const url=LANG==="en"?"https://studiojhl.com/love/en.html":"https://studiojhl.com/love/";
+  const text=tr(`나는 ‘${S.n}’ 나왔어 ㅋㅋ 너는 무슨 유형이야?`,`I got “${S.n}” lol. What’s your attachment style?`);
+  if(navigator.share){try{await navigator.share({title:tr("연애 애착유형 테스트","Attachment Style Test"),text,url})}catch(e){}return}
+  try{await navigator.clipboard.writeText(`${text} ${url}`);toast(tr("링크를 복사했어요. 원하는 곳에 붙여넣기 하세요.","Link copied! Paste it anywhere."))}
+  catch(e){toast(url)}
 }
 const MBEN=[["E","Extravert","Recharges with people"],["I","Introvert","Recharges alone"],["S","Sensing","Practical, concrete"],["N","Intuition","Ideas and meaning"],["T","Thinking","Logic, solutions"],["F","Feeling","Empathy, heart"],["J","Judging","Likes a plan"],["P","Perceiving","Goes with the flow"]];
 const MB=[["E","외향","사람 만나며 충전"],["I","내향","혼자 쉬며 충전"],["S","감각","현실적·구체적"],["N","직관","상상·의미 중시"],["T","사고","논리·해결 중심"],["F","감정","공감·마음 중심"],["J","판단","계획대로 움직임"],["P","인식","즉흥적으로 움직임"]];
@@ -1003,34 +1043,13 @@ $("mSkip").addEventListener("click",()=>nextStep(""));
 $("opts").addEventListener("click",e=>{const b=e.target.closest(".opt");if(b)pick(+b.dataset.v)});
 $("backBtn").addEventListener("click",()=>{if(state.i>0&&!lock){state.i--;renderQ()}});
 $("againBtn").addEventListener("click",()=>{$("toast").textContent="";show("intro")});
-$("copyBtn").addEventListener("click",openCard);
+$("copyBtn").addEventListener("click",saveCard);
+$("shareBtn").addEventListener("click",shareTest);
+$("openImg").addEventListener("click",openCard);
 $("mClose").addEventListener("click",()=>{$("modal").hidden=true});
 $("modal").addEventListener("click",e=>{if(e.target.id==="modal")$("modal").hidden=true});
-$("mSave").addEventListener("click",async()=>{
-  if(!cardBlob)return;
-  const name=cardName();
-  const mobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-  try{
-    const file=new File([cardBlob],name,{type:"image/png"});
-    if(mobile&&navigator.canShare&&navigator.canShare({files:[file]})){
-      await navigator.share({files:[file]});
-      $("mHint").textContent=tr("공유 창에서 ‘이미지 저장’을 고르면 사진첩에 저장돼요.","Choose “Save Image” in the share sheet to save it to your photos.");
-      return;
-    }
-  }catch(e){if(e&&e.name==="AbortError")return}
-  try{
-    const a=document.createElement("a");a.href=cardUrl;a.download=name;document.body.appendChild(a);a.click();a.remove();
-    $("mHint").textContent=tr("저장했어요! 다운로드 폴더나 사진첩을 확인해 주세요. 안 보이면 이미지를 길게 눌러 저장해 주세요.","Saved! Check your downloads or photos. If it’s not there, press and hold the image to save it.");
-  }catch(e){$("mHint").textContent=tr("여기서는 저장이 안 돼요. 이미지를 길게 눌러 저장해 주세요.","Saving doesn’t work here. Press and hold the image to save it.")}
-});
-$("mCopy").addEventListener("click",async()=>{
-  if(!cardBlob)return;
-  try{await navigator.clipboard.write([new ClipboardItem({"image/png":cardBlob})]);$("mHint").textContent=tr("이미지를 복사했어요. 카톡이나 인스타에 붙여넣기 하면 돼요.","Image copied! Paste it into your chat or Instagram story.")}
-  catch(e){$("mHint").textContent=tr("이 화면에서는 이미지 복사가 안 돼요. ‘이미지 저장하기’를 이용해 주세요.","Copying images doesn’t work here. Try “Save image.”")}
-});
-document.addEventListener("keydown",e=>{if(state.view==="quiz"&&/^[1-5]$/.test(e.key)){const b=$("opts").children[+e.key-1];if(b)pick(+b.dataset.v)}});
-
-const I18N={"t0": ["나의 연애 애착유형 테스트", "What’s Your Attachment Style?"], "t1": ["연애 속 24가지 장면에 직접 들어가 보세요. 그 순간 내 마음이 어떻게 움직이는지로 ‘불안’과 ‘회피’를 측정해, 12가지 세부 유형 중 나의 자리를 찾아드려요.", "Step into 24 real relationship moments. How your heart reacts in each one measures your anxiety and avoidance, and places you among 12 detailed love types."], "t2": ["24가지 상황", "24 scenarios"], "t3": ["약 5분", "About 5 min"], "t4": ["나 × 연인 MBTI 맞춤", "Tailored to your MBTI × theirs"], "t5": ["12가지 세부 유형", "12 result types"], "t6": ["<b>장면 속으로 들어가 주세요.</b> 시작 전에 나와 연인의 MBTI를 고르면, 장면은 연인이 실제로 할 법한 말과 행동으로, 선택지는 내가 실제로 할 법한 반응으로 바뀌어요.", "<b>Put yourself in the scene.</b> Pick your MBTI and your partner’s before you start. The scenes change to things your partner would actually say and do, and the answers change to how you would actually react."], "t7": ["<b>머리 말고 마음으로 골라요.</b> 상황마다 5가지 반응이 있어요. ‘이래야 성숙하지’가 아니라, 그 순간 실제로 내가 할 것 같은 반응에 가장 가까운 걸 골라 주세요.", "<b>Answer with your gut, not your head.</b> Each scene has 5 reactions. Don’t pick the “mature” one. Pick the one closest to what you’d really do in that moment."], "t8": ["시작하기", "Start"], "t9": ["← 이전", "← Back"], "t10": ["이 순간, 나와 가장 가까운 반응은?", "In this moment, what’s closest to you?"], "t11": ["나의 연애 애착유형은", "Your attachment style is"], "t12": ["이런 장면, 익숙하지 않나요?", "Sound familiar?"], "t13": ["나에게 꼭 맞는 조언", "Advice made for you"], "t14": ["두 가지 핵심 점수", "Your two core scores"], "t15": ["0~100점. 50점을 기준으로 높고 낮음이 큰 유형을 나눠요.", "From 0 to 100. Above or below 50 decides your main style."], "t16": ["세부 성향 6가지", "Your 6 sub-traits"], "t17": ["어떤 성향이 가장 강한지에 따라 같은 유형 안에서도 세부 유형이 갈려요.", "Which trait is strongest decides your type within the main style."], "t18": ["유형 구성 비율", "Your style mix"], "t19": ["누구나 여러 유형이 섞여 있어요. 지도 위 내 위치를 기준으로 계산한 비율이에요.", "Everyone is a blend. This mix is based on where you landed on the map."], "t20": ["12가지 세부 유형", "All 12 types"], "t21": ["테두리가 강조된 칸이 나의 유형이에요.", "The highlighted one is you."], "t22": ["결과 이미지로 저장", "Save result as image"], "t23": ["다시 하기", "Take it again"], "t24": ["결과 카드를 만드는 중이에요…", "Making your result card…"], "t25": ["이미지 저장하기", "Save image"], "t26": ["이미지 복사하기", "Copy image"], "t27": ["닫기", "Close"], "t28": ["성인 애착 연구에서 쓰는 ‘불안 × 회피’ 2차원 모델을 바탕으로 만든 자가 점검용 테스트예요. 의학적·심리학적 진단이 아니며, 애착 유형은 만나는 사람과 경험에 따라 충분히 달라질 수 있어요.", "This self-check is based on the anxiety × avoidance model used in adult attachment research. It isn’t a medical or psychological diagnosis, and attachment styles can change with the people you meet and the experiences you have."]};
+const I18N={"t0": ["나의 연애 애착유형 테스트", "What’s Your Attachment Style?"], "t1": ["연애 속 24가지 장면에 직접 들어가 보세요. 그 순간 내 마음이 어떻게 움직이는지로 ‘불안’과 ‘회피’를 측정해, 12가지 세부 유형 중 나의 자리를 찾아드려요.", "Step into 24 real relationship moments. How your heart reacts in each one measures your anxiety and avoidance, and places you among 12 detailed love types."], "t2": ["24가지 상황", "24 scenarios"], "t3": ["약 5분", "About 5 min"], "t4": ["나 × 연인 MBTI 맞춤", "Tailored to your MBTI × theirs"], "t5": ["12가지 세부 유형", "12 result types"], "t6": ["<b>내 이야기라고 상상하면서 읽어 보세요.</b> 시작할 때 나와 연인의 MBTI를 고르면, 장면은 연인이 할 법한 말과 행동으로, 선택지는 내가 할 법한 반응으로 바뀌어요.", "<b>Read it like it’s your own story.</b> Pick your MBTI and your partner’s at the start, and the scenes turn into things your partner would really say and do, with answers that sound like you."], "t7": ["<b>정답은 없어요.</b> 상황마다 5가지 반응이 있는데, 그중 ‘어, 이거 완전 나다’ 싶은 걸 고르면 돼요. 솔직하게 고를수록 결과가 더 잘 맞아요.", "<b>There’s no right answer.</b> Each scene has 5 reactions. Just pick the one that makes you go “wait, that’s so me.” The more honest you are, the better it fits."], "t8": ["시작하기", "Start"], "t9": ["← 이전", "← Back"], "t10": ["이 순간, 나와 가장 가까운 반응은?", "In this moment, what’s closest to you?"], "t11": ["나의 연애 애착유형은", "Your attachment style is"], "t12": ["이런 장면, 익숙하지 않나요?", "Sound familiar?"], "t13": ["나에게 꼭 맞는 조언", "Advice made for you"], "t14": ["두 가지 핵심 점수", "Your two core scores"], "t15": ["0~100점. 50점을 기준으로 높고 낮음이 큰 유형을 나눠요.", "From 0 to 100. Above or below 50 decides your main style."], "t16": ["세부 성향 6가지", "Your 6 sub-traits"], "t17": ["어떤 성향이 가장 강한지에 따라 같은 유형 안에서도 세부 유형이 갈려요.", "Which trait is strongest decides your type within the main style."], "t18": ["유형 구성 비율", "Your style mix"], "t19": ["누구나 여러 유형이 섞여 있어요. 지도 위 내 위치를 기준으로 계산한 비율이에요.", "Everyone is a blend. This mix is based on where you landed on the map."], "t20": ["12가지 세부 유형", "All 12 types"], "t21": ["테두리가 강조된 칸이 나의 유형이에요.", "The highlighted one is you."], "t22": ["결과 이미지로 저장", "Save result as image"], "t23": ["다시 하기", "Take it again"], "t24": ["결과 카드를 만드는 중이에요…", "Making your result card…"], "t25": ["이미지 저장하기", "Save image"], "t26": ["이미지 복사하기", "Copy image"], "t27": ["닫기", "Close"], "t28": ["성인 애착 연구에서 쓰는 ‘불안 × 회피’ 2차원 모델을 바탕으로 만든 자가 점검용 테스트예요. 의학적·심리학적 진단이 아니며, 애착 유형은 만나는 사람과 경험에 따라 충분히 달라질 수 있어요.", "This self-check is based on the anxiety × avoidance model used in adult attachment research. It isn’t a medical or psychological diagnosis, and attachment styles can change with the people you meet and the experiences you have."]};
+Object.assign(I18N,{share:["테스트 공유하기","Share the test"],save:["결과 이미지 저장","Save result image"],openimg:["저장이 안 되나요? 이미지 열어서 저장하기","Not saving? Open the image to save it"]});
 function applyLang(l){
   LANG=l;({FACETS,Q,MQ,UQ,TYPES,SUB}=DATA[l]);
   document.documentElement.lang=l;document.title=tr("연애 애착유형 테스트","Attachment Style Test");
