@@ -1013,8 +1013,8 @@ async function shareTest(){
   const S=SUB[last.sub];
   const url=LANG==="en"?"https://studiojhl.com/love/en.html":"https://studiojhl.com/love/";
   const text=tr(`나의 연애 애착유형은 ‘${S.n}’`,`My attachment style: ${S.n}`);
-  if(navigator.share){try{await navigator.share({title:tr("연애 애착유형 테스트","Attachment Style Test"),text,url})}catch(e){}return}
-  try{await navigator.clipboard.writeText(`${text} ${url}`);toast(tr("링크를 복사했어요. 원하는 곳에 붙여넣기 하세요.","Link copied! Paste it anywhere."))}
+  if(navigator.share){try{await navigator.share({text:`${text}\n${url}`})}catch(e){}return}
+  try{await navigator.clipboard.writeText(`${text}\n${url}`);toast(tr("링크를 복사했어요. 원하는 곳에 붙여넣기 하세요.","Link copied! Paste it anywhere."))}
   catch(e){toast(url)}
 }
 const MBEN=[["E","Extravert","Recharges with people"],["I","Introvert","Recharges alone"],["S","Sensing","Practical, concrete"],["N","Intuition","Ideas and meaning"],["T","Thinking","Logic, solutions"],["F","Feeling","Empathy, heart"],["J","Judging","Likes a plan"],["P","Perceiving","Goes with the flow"]];
